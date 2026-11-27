@@ -1,0 +1,6 @@
+{
+  "name": "Filtro Caça",
+  "description": "Painel Game Turbo com filtros visuais táticos (Caçador, Visão noturna, Olho de águia e Ultratransparente) e telemetria real de desempenho.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

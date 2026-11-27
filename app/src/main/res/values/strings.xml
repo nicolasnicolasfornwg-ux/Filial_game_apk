@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Filtro Caça</string>
+    <string name="tile_label">Filtro Caça</string>
+    <string name="nav_arena">Filtro</string>
+    <string name="nav_turbo">Turbo</string>
+    <string name="nav_profiles">Perfis</string>
+    <string name="panel_title">filtro-de-caça</string>
+    <string name="filter_normal_title">Original</string>
+    <string name="filter_normal_desc">Imagem padrão sem modificação de cor.</string>
+    <string name="filter_cacador_title">Caçador</string>
+    <string name="filter_cacador_desc">Inverte as cores do ecrã para ajudar a detectar alvos.</string>
+    <string name="filter_visao_noturna_title">Visão noturna</string>
+    <string name="filter_visao_noturna_desc">Ilumina o ambiente escuro para enxergar inimigos.</string>
+    <string name="filter_olho_aguia_title">Olho de águia</string>
+    <string name="filter_olho_aguia_desc">Melhora os contornos e aumenta o contraste tático.</string>
+    <string name="filter_ultratransparente_title">Ultratransparente</string>
+    <string name="filter_ultratransparente_desc">Melhora a nitidez para um campo de visão limpo.</string>
+</resources>

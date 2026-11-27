@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer tactical reticle ring with directional notches -->
+    <path
+        android:fillColor="#FF2E3B"
+        android:pathData="M54,24A30,30 0,1 1,24 54A30,30 0,0 1,54 24ZM54,31A23,23 0,1 0,77 54A23,23 0,0 0,54 31Z" />
+    <!-- Top, bottom, left, right tactical scope bars -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51.5,18H56.5V34H51.5Z M51.5,74H56.5V90H51.5Z M18,51.5H34V56.5H18Z M74,51.5H90V56.5H74Z" />
+    <!-- Central turbo eye / precision diamond -->
+    <path
+        android:fillColor="#FFB020"
+        android:pathData="M54,43L65,54L54,65L43,54Z" />
+    <path
+        android:fillColor="#0B0F17"
+        android:pathData="M54,49L59,54L54,59L49,54Z" />
+</vector>
